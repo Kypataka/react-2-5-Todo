@@ -1,0 +1,25 @@
+.sortSection {
+	margin-bottom: 20px;
+	text-align: center;
+}
+
+.sortButton {
+	padding: 10px 20px;
+	background: #e3f2fd;
+	color: #1565c0;
+	border: 2px solid #bbdefb;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.sortButton.active {
+	background: #2196f3;
+	color: white;
+	border-color: #2196f3;
+}
+
+.sortButton:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+}

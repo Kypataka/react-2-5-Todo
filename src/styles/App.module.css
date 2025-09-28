@@ -1,0 +1,18 @@
+.todoContainer {
+	max-width: 500px;
+	margin: 40px auto;
+	padding: 30px;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	background: linear-gradient(135deg, #f5f7fa 0%, #e3f2fd 100%);
+	border-radius: 12px;
+	box-shadow: 0 8px 25px rgba(33, 150, 243, 0.15);
+}
+
+.todoTitle {
+	text-align: center;
+	color: #1565c0;
+	margin-bottom: 30px;
+	font-weight: 700;
+	font-size: 28px;
+	text-shadow: 0 2px 4px rgba(21, 101, 192, 0.1);
+}

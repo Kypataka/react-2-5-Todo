@@ -1,0 +1,98 @@
+.todoItem {
+	padding: 16px 20px;
+	background: white;
+	border: 1px solid #bbdefb;
+	border-radius: 10px;
+	box-shadow: 0 3px 10px rgba(33, 150, 243, 0.1);
+	font-size: 16px;
+	transition: all 0.3s ease;
+	cursor: pointer;
+}
+
+.todoItem:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 6px 20px rgba(33, 150, 243, 0.25);
+	border-color: #64b5f6;
+	background: #f8fdff;
+}
+
+.todoItem.completed {
+	background: #e3f2fd;
+	color: #546e7a;
+	text-decoration: line-through;
+	border-color: #bbdefb;
+}
+
+.todoItem.completed:hover {
+	background: #d0e6f7;
+	transform: translateY(-1px);
+}
+
+.todoItem:not(.completed) {
+	color: #1565c0;
+	font-weight: 500;
+	border-left: 4px solid #2196f3;
+}
+
+.editMode {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+}
+
+.viewMode {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.todoActions {
+	display: flex;
+	gap: 8px;
+}
+
+.editButton,
+.deleteButton,
+.saveButton,
+.cancelButton {
+	padding: 6px 12px;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.editButton {
+	background: #fff3e0;
+	color: #f57c00;
+}
+
+.deleteButton {
+	background: #ffebee;
+	color: #d32f2f;
+}
+
+.saveButton {
+	background: #e8f5e8;
+	color: #388e3c;
+}
+
+.cancelButton {
+	background: #f5f5f5;
+	color: #757575;
+}
+
+.editButton:hover,
+.deleteButton:hover,
+.saveButton:hover,
+.cancelButton:hover {
+	transform: scale(1.1);
+}
+
+.editInput {
+	flex: 1;
+	padding: 8px 12px;
+	border: 2px solid #bbdefb;
+	border-radius: 6px;
+	font-size: 14px;
+}
